@@ -55,6 +55,7 @@ add_triton_library(TritonHCUGPUToLLVM
     LINK_LIBS PUBLIC
     TritonGPUToLLVM
     TritonHCUGPUIR
+    TritonHCUAnalysis
     ${_TLE_LIBS}
     LLVMCore
     LLVMPasses
